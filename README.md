@@ -1,4 +1,4 @@
-# usebridgecore-com
+# Bridgecore
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,89 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-usebridgecore-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://usebridgecore.com/
+Bridgecore provides a platform that connects various SaaS applications, enabling automated data flows and integrations between services such as Gmail, Google Drive, Slack, Typeform, Shopify, GitHub, and more. Users can set up triggers and actions to move information across tools without writing code, leveraging pre-built templates and customizable workflows. The service focuses on ease of use, security, and scalability for both individual and enterprise customers, offering a web-based dashboard and API access for advanced automation scenarios.
+
+**Areas:** Company · Integration · Automation · SaaS · Workflow
+
+## Bridgecore on APIs.io
+
+Everything profiled for Bridgecore is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/usebridgecore-com/](https://apis.io/providers/usebridgecore-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Bridgecore API](https://apis.io/apis/usebridgecore-com/bridgecore-api/) — Bridgecore API enables programmatic access to automation workflows and integrations. Documentation is available at the Bridgecore docs site.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Bridgecore Domain Security](https://apis.io/security/usebridgecore-com/usebridgecore-com-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://usebridgecore.com/)
+- [Documentation](https://usebridgecore.com/docs/box-upload-to-gmail.html)
+- [Terms of service](https://usebridgecore.com/terms.html)
+- [Privacy policy](https://usebridgecore.com/privacy.html)
+
+## API Evangelist rating
+
+**Kin Score 11.3** — emerging · rubric 0.27.0 · scored 2026-11-27
+
+| Facet | Score |
+|---|---|
+| Discoverability | 53.6 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 9.5 |
+| Access clarity | 21.1 |
+
+**Agent readiness 6.0** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 13.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/usebridgecore-com/](https://apis.io/providers/usebridgecore-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Bridgecore: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/usebridgecore-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
